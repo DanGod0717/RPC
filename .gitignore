@@ -1,0 +1,21 @@
+# Build output
+target/
+**/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Local runtime files
+*.log
+logs/
+.maven-repository/
+.upload-tmp-*/
+
+# OS
+.DS_Store
+Thumbs.db

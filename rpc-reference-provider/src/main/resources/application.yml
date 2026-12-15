@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: rpc-reference-provider
+
+rpc:
+  namespace: local
+  registry:
+    type: etcd
+    addresses:
+      - http://127.0.0.1:2379
+  provider:
+    port: 9000
+    advertise-host: localhost
